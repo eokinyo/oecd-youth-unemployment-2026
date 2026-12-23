@@ -1,0 +1,42 @@
+# Source: OECD Infra-annual labour statistics, monthly unemployment rates (DSD_LFS@DF_IALFS_UNE_M, v1.0)
+# API URL: https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_LFS@DF_IALFS_UNE_M,1.0/.UNE_LF_M.PT_LF_SUB._Z.Y._T.Y15T24+Y_GE25+Y_GE15._Z.M?startPeriod=2026-08&endPeriod=2026-10
+# Release: https://www.oecd.org/en/data/insights/statistical-releases/2026/12/unemployment-rates-updated-december-2026.html (10 Dec 2026, updated 14 Dec 2026)
+# Retrieved: 2026-12-23
+# Note: Latest common monthly seasonally adjusted rate in Aug-Oct 2026 for 35 OECD countries + OECD total.
+ref_area,name,period,total_pct,youth_15_24_pct,age_25_plus_pct
+AUS,Australia,2026-10,4.86222,11.25746,3.595968
+AUT,Austria,2026-10,6.6,13.2,5.7
+BEL,Belgium,2026-09,6.6,21.1,5
+CAN,Canada,2026-10,6.7,13.7,5.551684
+CHL,Chile,2026-09,9.857911,25.58765,8.625731
+COL,Colombia,2026-10,9.073343,18.44664,7.699866
+CRI,Costa Rica,2026-09,6.108262,16.99272,4.829759
+CZE,Czechia,2026-10,3,10.9,2.5
+DEU,Germany,2026-10,4.1,7.6,3.7
+DNK,Denmark,2026-10,6.6,13.8,5.3
+ESP,Spain,2026-10,10.3,23.3,9.2
+EST,Estonia,2026-10,8.2,23.2,6.9
+FIN,Finland,2026-10,10.6,26,8.5
+FRA,France,2026-10,8.3,21.5,6.7
+GBR,United Kingdom,2026-08,4.6,15.1,3.136316
+GRC,Greece,2026-10,7.7,14.7,7.3
+HUN,Hungary,2026-10,4.4,12.6,3.9
+IRL,Ireland,2026-10,4.8,11.5,3.8
+ISL,Iceland,2026-10,6.2,12.6,4.9
+ISR,Israel,2026-10,3.060694,5,2.841615
+JPN,Japan,2026-10,2.4,3.2,2.343265
+KOR,Korea,2026-10,2.5,5.621151,2.365875
+LTU,Lithuania,2026-10,6.6,15.9,6
+LUX,Luxembourg,2026-10,7.4,22.3,6.2
+LVA,Latvia,2026-10,6.8,16.3,6
+MEX,Mexico,2026-10,2.894772,6.227421,2.332515
+NLD,Netherlands,2026-10,4,9.2,3
+NOR,Norway,2026-10,4.6,13.9,3
+OECD,OECD,2026-10,5.042703,11.44949,4.230724
+POL,Poland,2026-10,3.6,12.3,3
+PRT,Portugal,2026-10,5.7,19.3,4.7
+SVK,Slovak Republic,2026-10,5.7,18.4,5.1
+SVN,Slovenia,2026-09,3.6,15.3,2.4
+SWE,Sweden,2026-10,8.2,23.6,6.1
+TUR,Türkiye,2026-10,8.3,14.4,7.202061
+USA,United States,2026-10,4.1,9.3,3.360382
