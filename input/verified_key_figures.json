@@ -1,0 +1,75 @@
+{
+  "retrieved_date": "2026-12-23",
+  "sources": {
+    "oecd_release": {
+      "title": "OECD unemployment rate remains stable at 5.0% in October 2026",
+      "published": "2026-12-10",
+      "updated": "2026-12-14",
+      "url": "https://www.oecd.org/en/data/insights/statistical-releases/2026/12/unemployment-rates-updated-december-2026.html"
+    },
+    "oecd_sdmx": {
+      "dataflow": "OECD.SDD.TPS,DSD_LFS@DF_IALFS_UNE_M,1.0",
+      "chart1_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_LFS@DF_IALFS_UNE_M,1.0/OECD.UNE_LF_M.PT_LF_SUB._Z.Y._T.Y_GE15+Y15T24+Y_GE25._Z.M?startPeriod=2019-01&endPeriod=2026-10",
+      "chart2_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_LFS@DF_IALFS_UNE_M,1.0/.UNE_LF_M.PT_LF_SUB._Z.Y._T.Y15T24+Y_GE25+Y_GE15._Z.M?startPeriod=2026-08&endPeriod=2026-10"
+    },
+    "bls_release": {
+      "title": "The Employment Situation - November 2026 (USDL-26-1747)",
+      "published": "2026-12-04",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    }
+  },
+  "figures": {
+    "fig1_oecd_total_oct_2026_pct": 5.0,
+    "fig1_oecd_total_oct_2026_exact": 5.042703,
+    "fig2_oecd_unemployed_change_oct_2026": 171000,
+    "fig2_oecd_unemployed_level_millions_oct_2026": 35.5,
+    "fig3_finland_oct_2026_pct": 10.6,
+    "fig3_finland_mom_pp": -0.4,
+    "fig3_spain_oct_2026_pct": 10.3,
+    "fig4_oecd_youth_oct_2026_pct": 11.4,
+    "fig4_oecd_25_plus_oct_2026_pct": 4.2,
+    "fig4_countries_gap_over_16pp": [
+      {
+        "ref_area": "FIN",
+        "name": "Finland",
+        "period": "2026-10",
+        "gap_pp": 17.5
+      },
+      {
+        "ref_area": "SWE",
+        "name": "Sweden",
+        "period": "2026-10",
+        "gap_pp": 17.5
+      },
+      {
+        "ref_area": "CHL",
+        "name": "Chile",
+        "period": "2026-09",
+        "gap_pp": 16.96
+      },
+      {
+        "ref_area": "EST",
+        "name": "Estonia",
+        "period": "2026-10",
+        "gap_pp": 16.3
+      },
+      {
+        "ref_area": "BEL",
+        "name": "Belgium",
+        "period": "2026-09",
+        "gap_pp": 16.1
+      },
+      {
+        "ref_area": "LUX",
+        "name": "Luxembourg",
+        "period": "2026-10",
+        "gap_pp": 16.1
+      }
+    ],
+    "fig5_us_payrolls_change_nov_2026": -6000,
+    "fig5_us_unemployment_nov_2026_pct": 4.0,
+    "fig5_us_unemployment_nov_2025_pct": 4.5,
+    "fig6_us_lfpr_nov_2026_pct": 61.8,
+    "fig6_us_epop_nov_2026_pct": 59.3
+  }
+}
